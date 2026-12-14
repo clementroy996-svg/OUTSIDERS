@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OUTSIDERS | Play With Honour</title>
+<style>
+:root {
+  --bg:#080d18; --panel:#111b2d; --cyan:#00e5ff;
+  --white:#f5f7ff; --muted:#9ba9bd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);
+font-family:Arial,sans-serif}
+header{padding:18px 6%;display:flex;justify-content:space-between;
+align-items:center;border-bottom:1px solid #26334a}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--cyan)}
+nav a{color:var(--white);text-decoration:none;margin-left:15px;font-size:13px}
+.hero{padding:75px 7%;text-align:center;
+background:radial-gradient(ellipse at top,#12324a,#080d18 70%)}
+.hero h1{font-size:clamp(38px,8vw,70px);margin:10px 0}
+.hero h1 span{color:var(--cyan)}
+.hero p{color:var(--muted);line-height:1.7}
+.btn{display:inline-block;background:var(--cyan);color:#001018;
+padding:13px 22px;border:0;border-radius:7px;
+font-weight:bold;text-decoration:none;cursor:pointer}
+section{padding:45px 7%}
+h2{font-size:27px}
+.sub{color:var(--muted);margin-top:-10px}
+.games,.tournaments{display:grid;grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--panel);padding:22px;border:1px solid #26334a;
+border-radius:12px}
+.card h3{margin-top:0}
+.card p{color:var(--muted);line-height:1.6}
+.tag{color:var(--cyan);font-size:12px;font-weight:bold}
+form{max-width:500px;display:grid;gap:13px}
+input,select{width:100%;padding:14px;background:#111b2d;
+border:1px solid #34435c;border-radius:7px;color:white}
+label{font-size:13px;color:var(--muted)}
+.notice{color:var(--muted);font-size:13px;line-height:1.6}
+#message{color:var(--cyan);margin-top:15px}
+table{width:100%;border-collapse:collapse}
+td,th{padding:13px;text-align:left;border-bottom:1px solid #26334a}
+th{color:var(--cyan)}
+footer{text-align:center;padding:30px;color:var(--muted);
+border-top:1px solid #26334a;font-size:13px}
+@media(max-width:600px){
+ header{align-items:flex-start;gap:12px;flex-direction:column}
+ nav a{margin:0 12px 0 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">OUTSIDERS<span>.</span></div>
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#tournaments">Tournaments</a>
+    <a href="#register">Register</a>
+    <a href="#rankings">Rankings</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p class="tag">KENYA ESPORTS COMMUNITY</p>
+  <h1>ENTER THE ARENA.<br><span>PROVE YOUR SKILL.</span></h1>
+  <p>Compete. Improve. Earn your reputation.<br>
+  Play with honour.</p>
+  <a class="btn" href="#register">JOIN OUTSIDERS</a>
+</div>
+
+<section id="games">
+  <h2>Choose Your Arena</h2>
+  <p class="sub">Three games. One competitive community.</p>
+  <div class="games">
+    <div class="card">
+      <div class="tag">01 / MOBILE FPS</div>
+      <h3>Call of Duty Mobile</h3>
+      <p>1v1 • 2v2 • Squad battles • TDM</p>
+    </div>
+    <div class="card">
+      <div class="tag">02 / BATTLE ROYALE</div>
+      <h3>Blood Strike</h3>
+      <p>Big Head • Squad Fight • Snipers • Hide & Seek</p>
+    </div>
+    <div class="card">
+      <div class="tag">03 / BATTLE ROYALE</div>
+      <h3>PUBG Mobile</h3>
+      <p>Custom rooms • Squad competitions</p>
+    </div>
+  </div>
+</section>
+
+<section id="tournaments">
+  <h2>Upcoming Tournaments</h2>
+  <p class="sub">Find your next challenge.</p>
+  <div class="tournaments">
+    <div class="card">
+      <div class="tag">CALL OF DUTY MOBILE</div>
+      <h3>Shipment 1v1</h3>
+      <p>Format: 1 versus 1</p>
+      <p>Status: Coming soon</p>
+    </div>
+    <div class="card">
+      <div class="tag">BLOOD STRIKE</div>
+      <h3>Squad Challenge</h3>
+      <p>Format: Squad</p>
+      <p>Status: Coming soon</p>
+    </div>
+    <div class="card">
+      <div class="tag">PUBG MOBILE</div>
+      <h3>Custom Room Battle</h3>
+      <p>Format: Squad</p>
+      <p>Status: Coming soon</p>
+    </div>
+  </div>
+</section>
+
+<section id="register">
+  <h2>Player Registration</h2>
+  <p class="sub">Join the OUTSIDERS community.</p>
+  <form id="registration">
+    <label>Player nickname</label>
+    <input id="nickname" required placeholder="Your gaming name">
+    <label>In-game ID</label>
+    <input id="gameid" required placeholder="Your player ID">
+    <label>Choose your game</label>
+    <select id="game" required>
+      <option value="">Select a game</option>
+      <option>Call of Duty Mobile</option>
+      <option>Blood Strike</option>
+      <option>PUBG Mobile</option>
+    </select>
+    <button class="btn" type="submit">REGISTER</button>
+  </form>
+  <p id="message"></p>
+  <p class="notice">Prototype registration only. This demo does not send or save your information to a shared server.</p>
+</section>
+
+<section id="rankings">
+  <h2>Leaderboard</h2>
+  <p class="sub">The competition starts here.</p>
+  <div class="card">
+    <table>
+      <tr><th>Rank</th><th>Player</th><th>Points</th></tr>
+      <tr><td>1</td><td>Coming soon</td><td>—</td></tr>
+      <tr><td>2</td><td>Coming soon</td><td>—</td></tr>
+      <tr><td>3</td><td>Coming soon</td><td>—</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">OUTSIDERS<span>.</span></div>
+  <p>PLAY WITH HONOUR.</p>
+  <p>© 2026 OUTSIDERS Esports</p>
+</footer>
+
+<script>
+document.getElementById("registration").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const nickname = document.getElementById("nickname").value.trim();
+  const gameid = document.getElementById("gameid").value.trim();
+  const game = document.getElementById("game").value;
+  document.getElementById("message").textContent =
+    "Welcome, " + nickname + "! Your demo registration is ready. Shared registration will be added later.";
+  this.reset();
+});
+</script>
+
+</body>
+</html>
